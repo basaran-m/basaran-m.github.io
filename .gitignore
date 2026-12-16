@@ -1,0 +1,5 @@
+# Hugo build output — regenerated on every build, never commit it
+public/
+resources/_gen/
+.hugo_build.lock
+.DS_Store

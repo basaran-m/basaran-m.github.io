@@ -1,0 +1,20 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>     <!-- optional: shows "Teaching" from teaching.md -->
+{{ .Content }}   
+
+<section id="research">
+  {{ with hugo.Data.intros.research }}<div class="intro">{{ . | markdownify }}</div>{{ end }}
+  <ul class="entries">
+    {{- range hugo.Data.research.items }}
+    <li>
+      {{ with .type }}<span class="tag">{{ . }}</span>{{ end }}
+      {{ if .url }}<a href="{{ .url }}">{{ .title | markdownify }}</a>{{ else }}{{ .title | markdownify }}{{ end }}
+      {{ with .note }}<span class="note">{{ . | markdownify }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+  {{ with hugo.Data.research.note }}<p>{{ . }}</p>{{ end }}
+</section>
+
+{{ end }}

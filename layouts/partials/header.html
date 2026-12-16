@@ -1,0 +1,12 @@
+<header class="site-header">
+  <nav aria-label="Main">
+    <a class="brand" href="{{ "/" | relURL }}">{{ site.Params.name }}</a>
+    <ul>
+      {{- range site.Menus.main }}
+      <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+      {{- end }}
+	  <li><button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle dark mode">◐</button></li>
+    </ul>
+    </ul>
+  </nav>
+</header>

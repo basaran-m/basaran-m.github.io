@@ -1,0 +1,48 @@
+
+baseURL = "https://example.github.io/"
+locale = "en-US"
+title = "Mehmet Basaran"
+
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[caches.images]
+  dir = ":cacheDir/images"
+
+[params]
+  name        = "Mehmet Basaran"
+  description = "Mehmet Basaran, PhD student in mathematics at The Ohio State University."
+  mainphoto   = "headshot_MehmetBasaran.jpg"   
+  crewphoto   = "crew-photo.jpeg"
+  cv          = "CV_MehmetBasaran.pdf"         
+  email       = "basaran.10@osu.edu"
+  office      = "Math Tower MW250"
+  profile     = "https://math.osu.edu/people/basaran.10"
+  math        = true 
+
+[[menus.main]]
+  name = "About Me"
+  url = "/about/"
+  weight = 10
+[[menus.main]]
+  name = "Teaching"
+  url = "/teaching/"
+  weight = 20  
+[[menus.main]]
+  name = "Research"
+  url = "/research/"
+  weight = 30
+[[menus.main]]
+  name = "Education"
+  url = "/education/"
+  weight = 40
+[[menus.main]]
+  name = "Friends"
+  url = "/friends/"
+  weight = 50
+[[menus.main]]
+  name = "Miscellaneous"
+  url = "/miscellaneous/"
+  weight = 60

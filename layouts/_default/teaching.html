@@ -1,0 +1,36 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+
+{{ with hugo.Data.teaching }}
+<section>
+  <h2>Class materials</h2>
+  <div class="materials">
+    {{- range .materials }}
+    <div class="material">
+      <h3>{{ .heading }}</h3>
+      <ul>
+        {{- range .links }}
+        <li><a href="{{ .url }}">{{ .name }}</a></li>
+        {{- end }}
+      </ul>
+      {{ with .note }}<p class="note">{{ . | markdownify }}</p>{{ end }}
+    </div>
+    {{- end }}
+  </div>
+  {{ with .acknowledgement }}<p>{{ . | markdownify }}</p>{{ end }}
+</section>
+
+<section>
+  <h2>Classes taught</h2>
+  {{- range .taught }}
+  <h3>{{ .school }}</h3>
+  <ul class="entries">
+    {{- range .courses }}
+    <li>{{ .course }} <span class="note">{{ .role }}: {{ .terms }}</span></li>
+    {{- end }}
+  </ul>
+  {{- end }}
+</section>
+{{ end }}
+{{ end }}

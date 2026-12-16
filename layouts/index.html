@@ -1,0 +1,21 @@
+{{/*
+  The home page. Text comes from content/_index.md (.Content),
+  lists come from the YAML files in data/ (hugo.Data.<filename>).
+*/}}
+{{ define "main" }}
+
+<section class="home" id="home">
+  {{- with site.Params.mainphoto }}
+  <img class="photo" src="{{ . | relURL }}" alt="Photo of {{ site.Params.name }}">
+  {{- end }}
+  <h1>Welcome!</h1>
+  
+  {{ .Content }}
+
+  <ul class="contact">
+    {{- with site.Params.email }}<li><strong>Email:</strong> {{ . }}</li>{{ end }}
+    {{- with site.Params.office }}<li><strong>Office:</strong> {{ . }}</li>{{ end }}
+    {{- with site.Params.profile }}<li><a href="{{ . }}">OSU website</a></li>{{ end }}
+  </ul>
+</section>
+{{ end }}

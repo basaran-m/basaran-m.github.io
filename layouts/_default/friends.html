@@ -1,0 +1,14 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>     
+{{ .Content }}   
+
+<section id="friends">
+{{ with hugo.Data.intros.friends }}<div class="intro">{{ . | markdownify }}</div>{{ end }}
+  <ul class="list">
+    {{- range hugo.Data.friends }}
+    <li><a href="{{ .url }}">{{ .name }}</a></li>
+    {{- end }}
+  </ul>
+</section>
+{{ end }}

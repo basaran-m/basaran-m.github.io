@@ -1,0 +1,19 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>     <!-- optional: shows "Teaching" from teaching.md -->
+{{ .Content }}   
+
+<section id="education">
+  <ul class="entries">
+    {{- range hugo.Data.education }}
+    <li>
+      <strong>{{ .degree }}</strong>, {{ .school }}
+      {{ with .advisor }}<span class="note">Advisor: {{ . }}</span>{{ end }}
+	  {{ with .thesis_advisor }}<span class="note">Thesis advisor: {{ . }}</span>{{ end }}
+      <span class="date">{{ .dates }}</span>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+
+{{ end }}

@@ -1,0 +1,19 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+
+{{ with hugo.Data.about }}
+<section id="about">
+{{- with site.Params.crewphoto }}
+  <figure class="photo">
+<img src="{{ . | relURL }}" alt="Photo of {{ site.Params.name }}">
+  <figcaption>Me at a Columbus Crew game (after they beat Messi's Miami) </figcaption>
+  </figure>
+{{- end }}
+  {{ .text | markdownify }}
+</section>
+{{ end }}
+
+
+{{ end }}
+

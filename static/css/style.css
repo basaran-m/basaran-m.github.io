@@ -1,0 +1,98 @@
+/* 1. Design tokens: change these first to set the overall look. */
+:root {
+  --text: #222;
+  --muted: #666;
+  --background: #fff;
+  --accent: #ba0c2f;      /* links and highlights (OSU scarlet) */
+  --rule: #e5e5e5;        /* divider lines */
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --width: 65rem;         /* width of the text column */
+}
+
+/* Dark mode: same variables, different values */
+[data-theme="dark"] {
+  --text: #e6e6e6;
+  --muted: #a0a0a0;
+  --background: #16181b;
+  --accent: #ba0c2f;      
+  --rule: #33373d;
+}
+
+.theme-toggle {
+  background: none; border: 1px solid var(--rule); border-radius: 6px;
+  color: var(--muted); cursor: pointer; font: inherit; padding: .1rem .5rem;
+}
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+
+/* 2. Base */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+main, .site-header nav, .site-footer {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+a { color: var(--accent); }
+h1, h2, h3, h4 { line-height: 1.2; }
+
+/* 3. Navigation bar */
+.site-header { border-bottom: 1px solid var(--rule); }
+.site-header nav {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: .5rem; padding-top: .75rem; padding-bottom: .75rem;
+  font-family: var(--font-ui);
+}
+.site-header .brand { font-weight: 600; color: var(--text); text-decoration: none; }
+.site-header ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; }
+.site-header ul a { color: var(--muted); text-decoration: none; }
+.site-header ul a:hover { color: var(--accent); }
+
+/* 4. Home section */
+.home { padding: 0.5rem 0; overflow: hidden; }
+.photo { float: right; width: 260px; margin: 0 0 1rem 1.5rem; }
+.photo img { display: block; width: 100%; }
+.photo figcaption {
+  font-size: .85rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: .4rem;
+  line-height: 1.4;
+}
+
+.badge { color: var(--accent); font-family: var(--font-ui); font-weight: 600; }
+.contact { padding-left: 1.2rem; }
+
+/* 5. Sections */
+section { border-top: 1px solid var(--rule); padding: 0.1rem 0; }
+h1 + section { border-top: 0; }
+.home { border-top: 0; }
+.entries li { margin: .5rem 0; }
+.tag {
+  font-family: var(--font-ui); font-size: .75rem; text-transform: uppercase;
+  color: var(--muted); margin-right: .4rem;
+}
+.note, .date, .footnote { color: var(--muted); }
+.note, .date { display: block; font-size: .95rem; }
+.inline-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+
+/* 6. Footer */
+.site-footer { color: var(--muted); font-size: .85rem; padding-bottom: 2rem; }
+
+.MJX_LiveRegion,
+.MJX_HoverRegion {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* 7. for Phones */
+@media (max-width: 600px) {
+  .photo { float: none; width: 200px; margin: 0 auto 1rem; }
+}

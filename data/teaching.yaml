@@ -1,0 +1,40 @@
+materials:
+  - heading: Worksheets
+    links:
+      - name: "MATH 2173 (Calculus 3)"
+        url: "https://www.overleaf.com/project/6af24d1f54ef807b08070243/share#f0953904c77fbbe8b9737bdb05ba9aa87d32d6850588ae24"
+      - name: "MATH 1149 (Trigonometry)"
+        url: "https://www.overleaf.com/project/6af24e452a35462073a6ad70/share#f22aba6781f2eba800268acb0e43bed5b87e64df883e714e"
+
+  - heading: Accessible versions
+    links:
+      - name: "MATH 2173 (Calculus 3)"
+        url: "https://www.overleaf.com/project/6af4d30ea6cab88962d18183/share#3a95f7e93915a5e9b375019af61f4646a3954175acc28254"
+      - name: "MATH 1149 (Trigonometry)"
+        url: "https://www.overleaf.com/project/6af4cf6374e7c9d93026d9f2/share#e8f5750045062814ac878e31db5bc839fc770694446181ed"
+    note: >-
+      I used Claude to make the notes accessible (I have not checked these for any
+      errors, so use at your own discretion). Each worksheet comes with an extra file
+      `Recitation_Week[n]-mathalt.tex` containing alt text for each math equation, and
+      with an already compiled pdf. The files need to be compiled using LuaLaTeX.
+      Standard Overleaf does not have enough compiling time, but the files should
+      compile locally without any issues.
+
+acknowledgement: >-
+  Thank you to [Dr. Caleb McWhorter](https://coffeeintotheorems.com/) for the
+  template for the worksheets and my CV!
+
+taught:
+  - school: The Ohio State University
+    courses:
+      - { course: "MATH 2153 (Calculus III)", role: Teaching Assistant, terms: "Autumn 26" }
+      - { course: "MATH 1151 (Calculus I)", role: Teaching Assistant, terms: "Autumn 22, Autumn 25" }
+      - { course: "MATH 2173 (Engineering Mathematics B)", role: Teaching Assistant, terms: "Spring 25" }
+      - { course: "MATH 1148 (College Algebra)", role: Teaching Assistant, terms: "Autumn 24" }
+      - { course: "MATH 1149 (Trigonometry)", role: Teaching Assistant, terms: "Spring 23, Autumn 23" }
+  - school: Syracuse University
+    courses:
+      - { course: "MAT 397 (Calculus III)", role: Teaching Assistant, terms: "Autumn 19, Spring 20" }
+  - school: Ulm University
+    courses:
+      - { course: "MathLab for Analysis I and Linear Algebra I", role: Teaching Assistant, terms: "Summer 18, Winter 18, Summer 19, Winter 20, Summer 21" }
