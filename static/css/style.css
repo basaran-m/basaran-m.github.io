@@ -14,8 +14,8 @@
 [data-theme="dark"] {
   --text: #e6e6e6;
   --muted: #a0a0a0;
-  --background: #16181b;
-  --accent: #ba0c2f;      
+  --background: #000001;
+  --accent: #e8334f;      
   --rule: #33373d;
 }
 
